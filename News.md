@@ -1,1 +1,5 @@
-Hello
+# March 8, 2016
+
+There's been a lot of changes to rachelpiOS over the past couple weeks. This is in the lead-up to a new RACHEL Pi 2 Spanish build. Here's what's changed:
+
+* We now wrapped `kiwix-serve` in a file called [`rachel-kiwix-start.pl`](https://github.com/rachelproject/rachelpiOS/blob/master/files/rachel-kiwix-start.pl) - it rebuilds the library file with whatever zim files are in the modules directory when starting kiwix. This means that adding/removing zim based modules is just as easy as a regular module now, with only the addition of a `service kiwix restart` or a reboot. In that directory there's also a kiwix-sample.zim and kiwix-sample-library.xml that display a sort of "It Works!" even if there are no zim-based rachel modules installed (and it's smaller than Ray Charles). There's also  an init-kiwix-service script in there too. I think it would be pretty great if all the rachel systems could just add/remove zim-based modules right from the rsync repository. Let me know what you think.
