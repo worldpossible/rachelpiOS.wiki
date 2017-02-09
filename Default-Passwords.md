@@ -10,7 +10,8 @@
 * RACHEL-Plus: root / 123lkj
 
 # KA Lite Admin
-* **current:** admin / Rachel+1
+* **current:** rachel / rachel
+* *old:* admin / Rachel+1
 * *old:* pi / rachel
 
 # MySQL
