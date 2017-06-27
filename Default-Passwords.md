@@ -1,13 +1,8 @@
-# RACHEL Admin
-* **current:** admin / Rachel+1
-* *old:* root / rachel
-
-# Intel CAP Upload & Admin
-* admin / Rachel+1
+Here are the default passwords for RACHEL-Pi formatted as username / password
 
 # ssh
-* RACHEL-Pi: pi / rachel (sudo once you're in)
-* RACHEL-Plus: root / 123lkj
+* pi / rachel 
+note, you can 'sudo' once you're in
 
 # KA Lite Admin
 * **current:** rachel / rachel
